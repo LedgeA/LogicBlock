@@ -5,11 +5,10 @@ A Flutter application for learning Python through lessons, coding problems, and 
 ## Screenshots
 
 <p>
-  <img src="docs/screenshots/home.png" alt="LogicBlock home screen with challenges, sandbox access, and lesson progress" width="340">
-  <img src="docs/screenshots/lesson.png" alt="LogicBlock lesson explaining Python variables and data types" width="340">
+  <img src="docs/screenshots/home.png" alt="LogicBlock home screen with challenges, sandbox access, and lesson progress" width="240">
+  <img src="docs/screenshots/blockly.png" alt="Blockly sandbox with an if/else program that compares 8 and 5 and prints a message in each branch" width="240">
+  <img src="docs/screenshots/output.png" alt="LogicBlock terminal output showing Greater after running the if/else program" width="240">
 </p>
-
-These are captures of the existing Flutter home and lesson screens running in a browser at a mobile-sized viewport. The Blockly/Skulpt sandbox uses a mobile WebView and is not shown in this browser preview.
 
 ## Features
 
